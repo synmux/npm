@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # Node 24 on Alpine, pinned by digest. Dependabot keeps the pin fresh.
-FROM node:26.13-alpine3.24@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6452710bffb5 AS base
+FROM node:26.14-alpine3.24@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f AS base
 
 # pnpm comes from Corepack, which reads the pinned version (and its integrity
 # hash) from the `packageManager` field in package.json.
